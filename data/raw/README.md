@@ -1,14 +1,14 @@
 
-##Raw Data##
+#Raw Data
 
 Esta pasta contém os dados originais utilizados no projeto, antes de qualquer processo de limpeza, transformação ou tratamento.
 
 
-##Organização##
+##Organização
 
 Os ficheiros presentes nesta pasta correspondem aos conjuntos de dados originais relacionados com Counter-Strike.
 
-##Notas##
+##Notas
 
 -Os dados originais devem ser preservados sem alterações.
 
